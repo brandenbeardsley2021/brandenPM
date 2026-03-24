@@ -1,0 +1,156 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="630" viewBox="0 0 1200 630">
+  <defs>
+    <!-- Clip right panel area -->
+    <clipPath id="rightClip">
+      <rect x="620" y="4" width="580" height="626"/>
+    </clipPath>
+    <!-- Radial gradient for the glow behind rays -->
+    <radialGradient id="burstGlow" cx="920" cy="630" r="500" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#F5A623" stop-opacity="0.35"/>
+      <stop offset="40%" stop-color="#F5A623" stop-opacity="0.12"/>
+      <stop offset="70%" stop-color="#533AF5" stop-opacity="0.06"/>
+      <stop offset="100%" stop-color="#FFFFFF" stop-opacity="0"/>
+    </radialGradient>
+    <!-- Soft gradient overlay for depth -->
+    <linearGradient id="panelFade" x1="620" y1="0" x2="1200" y2="630" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#F0F2FF" stop-opacity="0.6"/>
+      <stop offset="100%" stop-color="#FFF8F0" stop-opacity="0.4"/>
+    </linearGradient>
+  </defs>
+
+  <!-- Background -->
+  <rect width="1200" height="630" fill="#FFFFFF"/>
+
+  <!-- Top accent bar -->
+  <rect x="0" y="0" width="1200" height="4" fill="#533AF5"/>
+
+  <!-- === LEFT SIDE: Profile Info === -->
+
+  <!-- Tag pill -->
+  <rect x="60" y="80" width="280" height="36" rx="18" fill="#EEEDFF"/>
+  <text x="200" y="103" font-family="Helvetica, Arial, sans-serif" font-size="14" font-weight="500" fill="#533AF5" text-anchor="middle">Exploring PM · Payments Intelligence</text>
+
+  <!-- Name -->
+  <text x="60" y="180" font-family="Helvetica, Arial, sans-serif" font-size="44" font-weight="700" fill="#061B31">Branden Beardsley</text>
+
+  <!-- Divider -->
+  <rect x="60" y="200" width="50" height="3" rx="1.5" fill="#533AF5"/>
+
+  <!-- Role -->
+  <text x="60" y="248" font-family="Helvetica, Arial, sans-serif" font-size="18" font-weight="400" fill="#64788D">Payments Performance Manager, Adyen</text>
+  <text x="60" y="276" font-family="Helvetica, Arial, sans-serif" font-size="18" font-weight="400" fill="#64788D">Chicago, IL  ·  MS Data Science</text>
+
+  <!-- Company tags -->
+  <rect x="60" y="310" width="72" height="32" rx="6" fill="none" stroke="#C8CCD4" stroke-width="1"/>
+  <text x="96" y="331" font-family="Helvetica, Arial, sans-serif" font-size="13" font-weight="500" fill="#3A3F47" text-anchor="middle">Adyen</text>
+
+  <rect x="144" y="310" width="64" height="32" rx="6" fill="none" stroke="#C8CCD4" stroke-width="1"/>
+  <text x="176" y="331" font-family="Helvetica, Arial, sans-serif" font-size="13" font-weight="500" fill="#3A3F47" text-anchor="middle">Paze</text>
+
+  <rect x="220" y="310" width="74" height="32" rx="6" fill="none" stroke="#C8CCD4" stroke-width="1"/>
+  <text x="257" y="331" font-family="Helvetica, Arial, sans-serif" font-size="13" font-weight="500" fill="#3A3F47" text-anchor="middle">PayPal</text>
+
+  <rect x="306" y="310" width="72" height="32" rx="6" fill="none" stroke="#C8CCD4" stroke-width="1"/>
+  <text x="342" y="331" font-family="Helvetica, Arial, sans-serif" font-size="13" font-weight="500" fill="#3A3F47" text-anchor="middle">Chime</text>
+
+  <!-- URL -->
+  <text x="60" y="440" font-family="Helvetica, Arial, sans-serif" font-size="16" font-weight="400" fill="#533AF5">branden.cellix.ai</text>
+
+  <!-- === RIGHT SIDE: Starburst Visual === -->
+
+  <!-- Subtle background tint for right panel -->
+  <rect x="620" y="4" width="580" height="626" fill="url(#panelFade)"/>
+
+  <!-- Divider line between panels -->
+  <rect x="620" y="60" width="1" height="510" fill="#E5E7EB"/>
+
+  <!-- Glow behind burst -->
+  <g clip-path="url(#rightClip)">
+    <ellipse cx="920" cy="650" rx="420" ry="380" fill="url(#burstGlow)"/>
+
+    <!-- Starburst rays - warm tones (orange/amber) in center, cool tones (blue/purple) on edges -->
+    <!-- Each ray is a thin line from bottom center radiating outward -->
+
+    <!-- Core warm rays (orange/amber) -->
+    <line x1="920" y1="630" x2="920" y2="100" stroke="#F5A623" stroke-width="1.8" opacity="0.5"/>
+    <line x1="920" y1="630" x2="880" y2="80" stroke="#F5A623" stroke-width="1.5" opacity="0.45"/>
+    <line x1="920" y1="630" x2="960" y2="90" stroke="#F5A623" stroke-width="1.5" opacity="0.45"/>
+    <line x1="920" y1="630" x2="840" y2="110" stroke="#F7B944" stroke-width="1.3" opacity="0.4"/>
+    <line x1="920" y1="630" x2="1000" y2="105" stroke="#F7B944" stroke-width="1.3" opacity="0.4"/>
+    <line x1="920" y1="630" x2="900" y2="70" stroke="#F5A623" stroke-width="1.2" opacity="0.42"/>
+    <line x1="920" y1="630" x2="940" y2="75" stroke="#F5A623" stroke-width="1.2" opacity="0.42"/>
+    <line x1="920" y1="630" x2="855" y2="95" stroke="#F7B944" stroke-width="1.1" opacity="0.38"/>
+    <line x1="920" y1="630" x2="985" y2="98" stroke="#F7B944" stroke-width="1.1" opacity="0.38"/>
+    <line x1="920" y1="630" x2="810" y2="140" stroke="#F5A623" stroke-width="1.2" opacity="0.35"/>
+    <line x1="920" y1="630" x2="1030" y2="130" stroke="#F5A623" stroke-width="1.2" opacity="0.35"/>
+    <line x1="920" y1="630" x2="870" y2="60" stroke="#EDAB3A" stroke-width="1.0" opacity="0.36"/>
+    <line x1="920" y1="630" x2="970" y2="65" stroke="#EDAB3A" stroke-width="1.0" opacity="0.36"/>
+
+    <!-- Mid rays (transition warm to cool) -->
+    <line x1="920" y1="630" x2="780" y2="170" stroke="#C89030" stroke-width="1.1" opacity="0.3"/>
+    <line x1="920" y1="630" x2="1060" y2="160" stroke="#C89030" stroke-width="1.1" opacity="0.3"/>
+    <line x1="920" y1="630" x2="750" y2="210" stroke="#A87B45" stroke-width="1.0" opacity="0.28"/>
+    <line x1="920" y1="630" x2="1090" y2="195" stroke="#A87B45" stroke-width="1.0" opacity="0.28"/>
+    <line x1="920" y1="630" x2="720" y2="260" stroke="#8B6DB0" stroke-width="1.0" opacity="0.26"/>
+    <line x1="920" y1="630" x2="1120" y2="240" stroke="#8B6DB0" stroke-width="1.0" opacity="0.26"/>
+    <line x1="920" y1="630" x2="770" y2="190" stroke="#B88540" stroke-width="0.9" opacity="0.27"/>
+    <line x1="920" y1="630" x2="1075" y2="178" stroke="#B88540" stroke-width="0.9" opacity="0.27"/>
+
+    <!-- Cool outer rays (blue/indigo/purple) -->
+    <line x1="920" y1="630" x2="700" y2="310" stroke="#6B5CE7" stroke-width="1.0" opacity="0.25"/>
+    <line x1="920" y1="630" x2="1145" y2="290" stroke="#6B5CE7" stroke-width="1.0" opacity="0.25"/>
+    <line x1="920" y1="630" x2="680" y2="360" stroke="#533AF5" stroke-width="0.9" opacity="0.22"/>
+    <line x1="920" y1="630" x2="1165" y2="340" stroke="#533AF5" stroke-width="0.9" opacity="0.22"/>
+    <line x1="920" y1="630" x2="665" y2="410" stroke="#4A30D9" stroke-width="0.9" opacity="0.2"/>
+    <line x1="920" y1="630" x2="1180" y2="395" stroke="#4A30D9" stroke-width="0.9" opacity="0.2"/>
+    <line x1="920" y1="630" x2="655" y2="460" stroke="#3D28B8" stroke-width="0.8" opacity="0.18"/>
+    <line x1="920" y1="630" x2="1190" y2="445" stroke="#3D28B8" stroke-width="0.8" opacity="0.18"/>
+    <line x1="920" y1="630" x2="650" y2="510" stroke="#3525A0" stroke-width="0.8" opacity="0.16"/>
+    <line x1="920" y1="630" x2="1195" y2="500" stroke="#3525A0" stroke-width="0.8" opacity="0.16"/>
+
+    <!-- Extra density rays for fullness -->
+    <line x1="920" y1="630" x2="830" y2="50" stroke="#F5A623" stroke-width="0.8" opacity="0.3"/>
+    <line x1="920" y1="630" x2="1010" y2="55" stroke="#F5A623" stroke-width="0.8" opacity="0.3"/>
+    <line x1="920" y1="630" x2="795" y2="130" stroke="#EDAB3A" stroke-width="0.9" opacity="0.28"/>
+    <line x1="920" y1="630" x2="1045" y2="120" stroke="#EDAB3A" stroke-width="0.9" opacity="0.28"/>
+    <line x1="920" y1="630" x2="735" y2="235" stroke="#9A75C0" stroke-width="0.8" opacity="0.24"/>
+    <line x1="920" y1="630" x2="1105" y2="218" stroke="#9A75C0" stroke-width="0.8" opacity="0.24"/>
+    <line x1="920" y1="630" x2="690" y2="335" stroke="#5D45E0" stroke-width="0.8" opacity="0.22"/>
+    <line x1="920" y1="630" x2="1155" y2="315" stroke="#5D45E0" stroke-width="0.8" opacity="0.22"/>
+
+    <!-- Fine accent rays -->
+    <line x1="920" y1="630" x2="910" y2="40" stroke="#F5A623" stroke-width="0.6" opacity="0.35"/>
+    <line x1="920" y1="630" x2="930" y2="45" stroke="#F5A623" stroke-width="0.6" opacity="0.35"/>
+    <line x1="920" y1="630" x2="860" y2="55" stroke="#F7B944" stroke-width="0.6" opacity="0.3"/>
+    <line x1="920" y1="630" x2="980" y2="50" stroke="#F7B944" stroke-width="0.6" opacity="0.3"/>
+    <line x1="920" y1="630" x2="760" y2="155" stroke="#D49838" stroke-width="0.6" opacity="0.25"/>
+    <line x1="920" y1="630" x2="1080" y2="145" stroke="#D49838" stroke-width="0.6" opacity="0.25"/>
+
+    <!-- Dots at ray endpoints for particle effect -->
+    <circle cx="920" cy="100" r="2.5" fill="#F5A623" opacity="0.5"/>
+    <circle cx="880" cy="80" r="2" fill="#F5A623" opacity="0.45"/>
+    <circle cx="960" cy="90" r="2" fill="#F5A623" opacity="0.45"/>
+    <circle cx="840" cy="110" r="2" fill="#F7B944" opacity="0.4"/>
+    <circle cx="1000" cy="105" r="2" fill="#F7B944" opacity="0.4"/>
+    <circle cx="810" cy="140" r="1.8" fill="#F5A623" opacity="0.35"/>
+    <circle cx="1030" cy="130" r="1.8" fill="#F5A623" opacity="0.35"/>
+    <circle cx="780" cy="170" r="1.8" fill="#C89030" opacity="0.3"/>
+    <circle cx="1060" cy="160" r="1.8" fill="#C89030" opacity="0.3"/>
+    <circle cx="750" cy="210" r="1.5" fill="#A87B45" opacity="0.28"/>
+    <circle cx="1090" cy="195" r="1.5" fill="#A87B45" opacity="0.28"/>
+    <circle cx="720" cy="260" r="1.5" fill="#8B6DB0" opacity="0.26"/>
+    <circle cx="1120" cy="240" r="1.5" fill="#8B6DB0" opacity="0.26"/>
+    <circle cx="700" cy="310" r="1.5" fill="#6B5CE7" opacity="0.25"/>
+    <circle cx="1145" cy="290" r="1.5" fill="#6B5CE7" opacity="0.25"/>
+    <circle cx="680" cy="360" r="1.5" fill="#533AF5" opacity="0.22"/>
+    <circle cx="1165" cy="340" r="1.5" fill="#533AF5" opacity="0.22"/>
+    <circle cx="665" cy="410" r="1.5" fill="#4A30D9" opacity="0.2"/>
+    <circle cx="1180" cy="395" r="1.5" fill="#4A30D9" opacity="0.2"/>
+    <circle cx="910" cy="40" r="2" fill="#F5A623" opacity="0.35"/>
+    <circle cx="930" cy="45" r="2" fill="#F5A623" opacity="0.35"/>
+    <circle cx="860" cy="55" r="1.8" fill="#F7B944" opacity="0.3"/>
+    <circle cx="980" cy="50" r="1.8" fill="#F7B944" opacity="0.3"/>
+    <circle cx="830" cy="50" r="1.5" fill="#F5A623" opacity="0.3"/>
+    <circle cx="1010" cy="55" r="1.5" fill="#F5A623" opacity="0.3"/>
+  </g>
+</svg>
